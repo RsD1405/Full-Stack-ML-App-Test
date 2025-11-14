@@ -1,0 +1,11 @@
+# Core ML + Utils
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+
+# API stack
+fastapi[standard]
+uvicorn
+pydantic
